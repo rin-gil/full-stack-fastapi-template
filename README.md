@@ -49,14 +49,20 @@
     <a href="https://github.com/astral-sh/ruff">
         <img alt="Ruff" src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json">
     </a>
+    <a href="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/audit.yml">
+        <img src="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/audit.yml/badge.svg" alt="Audit">
+    </a>
     <a href="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/lint.yml">
         <img src="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/lint.yml/badge.svg" alt="Lint">
     </a>
     <a href="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/pytest.yml">
         <img src="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/pytest.yml/badge.svg" alt="Pytest">
     </a>
-    <a href="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/frontend.yml">
-        <img src="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/frontend.yml/badge.svg" alt="Frontend">
+    <a href="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/frontend-lint.yml">
+        <img src="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/frontend-lint.yml/badge.svg" alt="Frontend Lint">
+    </a>
+    <a href="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/frontend-test.yml">
+        <img src="https://github.com/iRingil/full-stack-fastapi-template/actions/workflows/frontend-test.yml/badge.svg" alt="Frontend Test">
     </a>
     <a href="https://github.com/iRingil/full-stack-fastapi-template/blob/master/LICENSE.md">
         <img src="https://img.shields.io/badge/license-MIT-success" alt="MIT license">

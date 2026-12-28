@@ -141,7 +141,7 @@ basedpyright
   for every test and gives the fixtures: `client` (the real application), `create_user` / `create_item`,
   `auth_headers`, `outbox` (the emails, never sent), `log_messages`.
 - Ruff runs with `select = ["ALL"]`, basedpyright in the `all` mode; Ruff, basedpyright and pip-audit are installed
-  globally, their versions are pinned in `.github/workflows/lint.yml`.
+  globally, their versions are pinned in `.github/workflows/lint.yml` and `audit.yml`.
 
 ## Deployment
 

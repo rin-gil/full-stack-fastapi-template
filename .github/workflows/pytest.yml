@@ -10,14 +10,14 @@ on:
       - 'backend/src/**'
       - 'backend/tests/**'
       - 'backend/pyproject.toml'
-      - '.github/workflows/**'
+      - '.github/workflows/pytest.yml'
   pull_request:
     branches: [ "master" ]
     paths:
       - 'backend/src/**'
       - 'backend/tests/**'
       - 'backend/pyproject.toml'
-      - '.github/workflows/**'
+      - '.github/workflows/pytest.yml'
 
 jobs:
   test:

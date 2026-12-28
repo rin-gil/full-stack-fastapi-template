@@ -1,4 +1,4 @@
-name: Frontend
+name: Frontend Test
 
 permissions:
   contents: read
@@ -8,18 +8,15 @@ on:
     branches: [ "master" ]
     paths:
       - 'frontend/**'
-      - '.github/workflows/frontend.yml'
+      - '.github/workflows/frontend-test.yml'
   pull_request:
     branches: [ "master" ]
     paths:
       - 'frontend/**'
-      - '.github/workflows/frontend.yml'
-  # New advisories appear while the code stays unchanged
-  schedule:
-    - cron: '27 5 * * 1'
+      - '.github/workflows/frontend-test.yml'
 
 jobs:
-  check:
+  test:
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -34,13 +31,6 @@ jobs:
           cache-dependency-path: frontend/package-lock.json
       - name: Install dependencies
         run: npm ci
-      # Audits the whole installed tree, transitive packages included
-      - name: npm audit
-        run: npm audit --omit=dev --audit-level=high
-      - name: Biome
-        run: npx biome ci
-      - name: TypeScript
-        run: npm run typecheck
       # Fails below 100% of lines, branches, functions and statements (thresholds in vitest.config.ts)
       - name: Vitest
         run: npm run coverage
